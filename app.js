@@ -27,18 +27,22 @@
     obsidian: {
       bigWord: "CONSPIRE",
       img: "assets/case_letty_desktop_hero.webp",
+      url: "confeitarialetty • site conceito",
     },
     cobalto: {
-      bigWord: "IMPACTO",
-      img: "assets/case_letty_pour.webp",
+      bigWord: "VENDAS",
+      img: "assets/case_conspire_club.webp",
+      url: "conspire club • e-commerce esportivo",
     },
     salvia: {
-      bigWord: "ESTÉTICA",
-      img: "assets/case_letty_festa.webp",
+      bigWord: "PROJETO 3D",
+      img: "assets/case_studio_3d.webp",
+      url: "estúdio 24m² • configurador 3d",
     },
     terracota: {
       bigWord: "MARCA",
-      img: "assets/case_letty_footer.webp",
+      img: "assets/case_letty_festa.webp",
+      url: "confeitaria letty • troca de temas",
     },
   };
 
@@ -49,6 +53,7 @@
 
   const heroBigWord = document.getElementById("heroBigWord");
   const heroShowcaseImg = document.getElementById("heroShowcaseImg");
+  const heroBrowserUrl = document.getElementById("heroBrowserUrl");
   const themeButtons = document.querySelectorAll(".theme-pill");
 
   themeButtons.forEach((btn) => {
@@ -72,6 +77,7 @@
         heroBigWord.classList.remove("is-switching");
         heroShowcaseImg.src = cfg.img;
         heroShowcaseImg.classList.remove("is-switching");
+        if (heroBrowserUrl && cfg.url) heroBrowserUrl.textContent = cfg.url;
       }, 170);
     });
   });

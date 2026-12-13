@@ -29,7 +29,7 @@
 
     <nav class="nav-links" aria-label="Navegação principal">
       <a href="#transformacao">Diferencial</a>
-      <a href="#portfolio">Case Real</a>
+      <a href="#portfolio">Portfólio</a>
       <a href="#planos">Soluções</a>
       <a href="#orcamento">Orçamento</a>
     </nav>
@@ -98,7 +98,7 @@
               <span aria-hidden="true">→</span>
             </a>
             <a class="btn-secondary" href="#portfolio">
-              Ver case real ao vivo
+              Ver projetos no ar
             </a>
           </div>
 
@@ -133,7 +133,7 @@
           <div class="browser-mockup" id="heroDesktopCard">
             <div class="browser-chrome">
               <span class="dots"><i></i><i></i><i></i></span>
-              <span class="browser-url">confeitarialetty • projeto conspire</span>
+              <span class="browser-url" id="heroBrowserUrl">confeitarialetty • site conceito</span>
               <span class="live-pill">LIVE</span>
             </div>
             <div class="browser-screen">
@@ -223,80 +223,155 @@
     </section>
 
     <!-- ============================================================
-         SEÇÃO 3: CASE REAL EM DESTAQUE + SOMBRAS DE PROFUNDIDADE 1/4
+         SEÇÃO 3: PORTFÓLIO REAL MULTI-NICHOS + SOMBRAS DE PROFUNDIDADE 1/4
          ============================================================ -->
-    <section class="portfolio-section" id="portfolio" aria-label="Case real Conspire">
+    <section class="portfolio-section" id="portfolio" aria-label="Portfólio real Conspire">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">CASE REAL NO AR • PROVA DE QUALIDADE</span>
+          <span class="section-kicker">PORTFÓLIO REAL NO AR • MÚLTIPLOS NICHOS</span>
           <h2>Não prometemos design bonito. <em>Mostramos funcionando.</em></h2>
           <p>
-            Veja os detalhes do site conceito que criamos para a <strong>Confeitaria Letty (Curitiba)</strong> — cada bloco abaixo reage ao movimento do mouse com sombra de profundidade real.
+            De sites conceito editoriais e e-commerces completos até configuradores 3D interativos e sistemas SaaS com PIX — clique e teste nossos projetos reais ao vivo.
           </p>
         </div>
 
         <div class="case-grid">
+          <!-- Case 1: Confeitaria Letty -->
           <article class="case-card" data-depth-card>
             <div class="case-media">
-              <img src="assets/case_letty_festa.webp" alt="" class="case-shadow" aria-hidden="true" />
-              <img src="assets/case_letty_festa.webp" alt="Troca dinâmica de tema e produto no Hero" class="case-img" loading="lazy" />
+              <img src="assets/case_letty_desktop_hero.webp" alt="" class="case-shadow" aria-hidden="true" />
+              <img src="assets/case_letty_desktop_hero.webp" alt="Site conceito Confeitaria Letty Pet Food" class="case-img" loading="lazy" />
             </div>
             <div class="case-info">
-              <span class="case-tag">INTERAÇÃO NO HERO</span>
-              <h3>Troca de produto que muda o site inteiro</h3>
-              <p>O cliente interage com os sabores/produtos e toda a identidade da página responde na hora.</p>
+              <div class="case-top-row">
+                <span class="case-tag">SITE CONCEITO • GASTRONOMIA PET</span>
+                <span class="case-status">NO AR</span>
+              </div>
+              <h3>Confeitaria Letty — Pet Food</h3>
+              <p>Troca dinâmica de sabores/temas, animação de 48 quadros no scroll, montador de kit festa com WhatsApp pronto e preços atualizados ao vivo via Google Sheets.</p>
+              <a
+                class="case-live-link"
+                href="https://brunosguedes.github.io/confeitaria-letty-site-conceito/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver projeto ao vivo ↗
+              </a>
             </div>
           </article>
 
+          <!-- Case 2: Conspire Club Brasil -->
           <article class="case-card" data-depth-card>
             <div class="case-media">
-              <img src="assets/case_letty_pour.webp" alt="" class="case-shadow" aria-hidden="true" />
-              <img src="assets/case_letty_pour.webp" alt="Animação em 48 quadros controlada pela rolagem" class="case-img" loading="lazy" />
+              <img src="assets/case_conspire_club.webp" alt="" class="case-shadow" aria-hidden="true" />
+              <img src="assets/case_conspire_club.webp" alt="Loja virtual Conspire Club Brasil" class="case-img" loading="lazy" />
             </div>
             <div class="case-info">
-              <span class="case-tag">SCROLL SCRUBBING</span>
-              <h3>Animações fluidas guiadas pela rolagem</h3>
-              <p>Sequências otimizadas em WebP/Canvas que prendem a atenção sem pesar nem travar o navegador.</p>
+              <div class="case-top-row">
+                <span class="case-tag">E-COMMERCE • LOJA DE VENDAS</span>
+                <span class="case-status">NO AR</span>
+              </div>
+              <h3>Conspire Club Brasil</h3>
+              <p>Loja virtual esportiva de alta conversão com catálogo filtrável de +90 produtos, vitrine por clubes, combos promocionais, desconto no PIX e atendimento direto no WhatsApp.</p>
+              <a
+                class="case-live-link"
+                href="https://brunosguedes.github.io/conspire-club/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Abrir loja ao vivo ↗
+              </a>
             </div>
           </article>
 
+          <!-- Case 3: Visualizador 3D Studio 24m² -->
           <article class="case-card" data-depth-card>
-            <div class="case-media case-media-phone">
-              <img src="assets/case_letty_mobile_pour.webp" alt="" class="case-shadow case-shadow-phone" aria-hidden="true" />
-              <img src="assets/case_letty_mobile_pour.webp" alt="Experiência mobile 390px validada" class="case-img case-img-phone" loading="lazy" />
+            <div class="case-media">
+              <img src="assets/case_studio_3d.webp" alt="" class="case-shadow" aria-hidden="true" />
+              <img src="assets/case_studio_3d.webp" alt="Visualizador 3D interativo de planta 24m²" class="case-img" loading="lazy" />
             </div>
             <div class="case-info">
-              <span class="case-tag">MOBILE-FIRST REAL</span>
-              <h3>Pensado para quem acessa pelo Instagram</h3>
-              <p>Mais de 80% dos clientes chegam pelo celular — botões confortáveis, carregamento rápido e pedidos prontos no WhatsApp.</p>
+              <div class="case-top-row">
+                <span class="case-tag">EXPERIÊNCIA 3D • ARQUITETURA &amp; IMÓVEIS</span>
+                <span class="case-status">NO AR</span>
+              </div>
+              <h3>Estúdio de Projeto 3D (Planta 24m²)</h3>
+              <p>Configurador arquitetônico 3D em tempo real no navegador: troca de pisos, revestimentos, iluminação, câmeras por cômodo e movimentação de móveis em WebGL.</p>
+              <a
+                class="case-live-link"
+                href="https://brunosguedes.github.io/studio-24m2-7k9x/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Explorar em 3D ao vivo ↗
+              </a>
             </div>
           </article>
 
+          <!-- Case 4: SaaS Multi-Tenant com PIX Split (Projeto Privado Sob Medida) -->
           <article class="case-card" data-depth-card>
             <div class="case-media">
-              <img src="assets/case_letty_footer.webp" alt="" class="case-shadow" aria-hidden="true" />
-              <img src="assets/case_letty_footer.webp" alt="Rodapé editorial com tipografia texturizada" class="case-img" loading="lazy" />
+              <div class="saas-preview-shadow case-shadow" aria-hidden="true"></div>
+              <div class="saas-preview-card case-img">
+                <div class="saas-bar">
+                  <span class="saas-badge">SISTEMA SAAS • MULTI-TENANT</span>
+                  <span class="saas-live-dot">● PIX SPLIT ATIVO</span>
+                </div>
+                <div class="saas-metrics">
+                  <div class="saas-metric">
+                    <small>ARQUITETURA</small>
+                    <strong>Multi-Clubes</strong>
+                  </div>
+                  <div class="saas-metric">
+                    <small>PAGAMENTOS</small>
+                    <strong>PIX Split Asaas</strong>
+                  </div>
+                  <div class="saas-metric">
+                    <small>BANCO &amp; AUTH</small>
+                    <strong>Supabase + RLS</strong>
+                  </div>
+                </div>
+                <div class="saas-bars" aria-hidden="true">
+                  <span style="height:46%"></span>
+                  <span style="height:68%"></span>
+                  <span style="height:58%"></span>
+                  <span style="height:88%"></span>
+                  <span style="height:76%"></span>
+                  <span style="height:100%"></span>
+                </div>
+              </div>
             </div>
             <div class="case-info">
-              <span class="case-tag">ASSINATURA VISUAL</span>
-              <h3>Detalhes que fazem o cliente lembrar da marca</h3>
-              <p>Tipografia gigante texturizada e acabamentos dignos de grandes marcas nacionais.</p>
+              <div class="case-top-row">
+                <span class="case-tag">SISTEMA SOB MEDIDA • SAAS &amp; PAGAMENTOS</span>
+                <span class="case-status case-status-private">PROJETO PRIVADO</span>
+              </div>
+              <h3>Plataforma de Gestão com PIX Split</h3>
+              <p>Aplicação SaaS completa em TypeScript + Supabase para gestão multi-unidades com cobrança automatizada e repasse financeiro via PIX Split (Asaas).</p>
+              <a
+                class="case-live-link"
+                href="https://wa.me/5522999632040?text=Ol%C3%A1%20Conspire!%20Vi%20o%20case%20de%20Sistema%20SaaS%20com%20PIX%20no%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto%20sob%20medida%20para%20a%20minha%20empresa."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Quero um sistema sob medida →
+              </a>
             </div>
           </article>
         </div>
 
         <div class="case-live-banner">
           <div>
-            <strong>Quer navegar no projeto real agora?</strong>
-            <p>Abra o site da Confeitaria Letty em uma nova aba e teste todos os efeitos ao vivo.</p>
+            <strong>Sua empresa pode ser o próximo case de destaque.</strong>
+            <p>Criamos do zero para o seu nicho — seja loja virtual, site conceito, experiência 3D ou sistema sob medida.</p>
           </div>
           <a
             class="btn-primary"
-            href="https://brunosguedes.github.io/confeitaria-letty-site-conceito/"
+            href="https://wa.me/5522999632040?text=Ol%C3%A1%20Conspire!%20Vi%20os%20projetos%20no%20portf%C3%B3lio%20e%20quero%20fazer%20um%20or%C3%A7amento%20para%20o%20site%20da%20minha%20empresa!"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <span>Abrir case ao vivo ↗</span>
+            <span>Falar sobre meu projeto →</span>
           </a>
         </div>
       </div>

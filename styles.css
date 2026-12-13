@@ -838,6 +838,8 @@ a {
 
 .case-card {
   position: relative;
+  display: flex;
+  flex-direction: column;
   border-radius: var(--radius-lg);
   padding: 24px;
   background: linear-gradient(155deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
@@ -882,10 +884,19 @@ a {
   will-change: transform;
 }
 
-.case-img-phone,
-.case-shadow-phone {
-  max-height: 245px;
-  border-radius: 22px;
+.case-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.case-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
 }
 
 .case-tag {
@@ -894,21 +905,139 @@ a {
   font-weight: 800;
   letter-spacing: 0.14em;
   color: var(--accent);
-  margin-bottom: 6px;
+}
+
+.case-status {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(82, 183, 136, 0.18);
+  border: 1px solid rgba(124, 224, 176, 0.35);
+  color: #7CE0B0;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.case-status-private {
+  background: rgba(229, 193, 120, 0.14);
+  border-color: rgba(229, 193, 120, 0.35);
+  color: var(--accent);
 }
 
 .case-info h3 {
   margin: 0 0 8px;
   font-family: "Syne", sans-serif;
-  font-size: 1.25rem;
+  font-size: 1.28rem;
   line-height: 1.2;
 }
 
 .case-info p {
-  margin: 0;
+  margin: 0 0 18px;
   font-size: 0.9rem;
   line-height: 1.54;
   color: var(--text-muted);
+}
+
+.case-live-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #FFFFFF;
+  font-size: 0.84rem;
+  font-weight: 800;
+  transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease, transform 0.22s ease;
+}
+
+.case-live-link:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* Preview UI elegante para o Case SaaS Privado */
+.saas-preview-shadow {
+  width: 90%;
+  height: 210px;
+  background: #000000;
+}
+
+.saas-preview-card {
+  width: 94%;
+  height: 224px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(155deg, #121B2E 0%, #090D18 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.saas-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.saas-badge {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.saas-live-dot {
+  color: #7CE0B0;
+}
+
+.saas-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.saas-metric {
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.saas-metric small {
+  display: block;
+  font-size: 0.56rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.saas-metric strong {
+  display: block;
+  font-size: 0.78rem;
+  color: #FFFFFF;
+}
+
+.saas-bars {
+  height: 62px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  align-items: end;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+.saas-bars span {
+  display: block;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(180deg, var(--accent) 0%, rgba(229, 193, 120, 0.18) 100%);
 }
 
 .case-live-banner {
