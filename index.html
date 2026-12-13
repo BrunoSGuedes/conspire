@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conspire — Estúdio de Sites Conceito &amp; Alta Conversão para Empresas</title>
+  <meta name="description" content="A Conspire cria sites conceito, landing pages interativas e experiências digitais sob medida para empresas que querem se destacar e vender mais pelo WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="obsidian">
+
+  <!-- Navbar Editorial Fixa -->
+  <header class="site-nav" id="siteNav">
+    <a href="#hero" class="brand-lockup" aria-label="Conspire Studio">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="20" height="20" fill="none">
+          <path d="M20.5 8.5A8.5 8.5 0 1 0 20.5 19.5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="19.5" cy="14" r="2.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>CONSPIRE</strong>
+        <small>WEB STUDIO • SITES CONCEITO</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#transformacao">Diferencial</a>
+      <a href="#portfolio">Case Real</a>
+      <a href="#planos">Soluções</a>
+      <a href="#orcamento">Orçamento</a>
+    </nav>
+
+    <a
+      class="nav-cta"
+      href="https://wa.me/5522999632040?text=Ol%C3%A1%20Conspire!%20Quero%20conversar%20sobre%20a%20cria%C3%A7%C3%A3o%20de%20um%20site%20de%20alto%20impacto%20para%20a%20minha%20empresa."
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <span>Falar no WhatsApp</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+    </a>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         SEÇÃO 1: HERO EDITORIAL + PARALLAX MULTICAMADAS + TROCA DE TEMA
+         ============================================================ -->
+    <section class="hero" id="hero" aria-label="Conspire — Sites Conceito para Empresas">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+
+      <!-- Palavra gigante ao fundo -->
+      <div class="hero-backdrop-word" aria-hidden="true">
+        <span id="heroBigWord">CONSPIRE</span>
+      </div>
+
+      <!-- Camadas flutuantes de parallax (mouse no desktop / scroll suave no celular) -->
+      <div class="parallax-stage" aria-hidden="true">
+        <div class="float-chip chip-perf" data-parallax="0.55" data-base-rot="-4">
+          <span class="chip-dot"></span>
+          <span>60fps • Mobile &amp; Desktop</span>
+        </div>
+        <div class="float-chip chip-wa" data-parallax="1.15" data-base-rot="3">
+          <span class="chip-dot"></span>
+          <span>WhatsApp pré-preenchido</span>
+        </div>
+        <div class="float-orb orb-left" data-parallax="1.75" data-base-rot="0"></div>
+        <div class="float-orb orb-right" data-parallax="1.45" data-base-rot="0"></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-copy-col">
+          <div class="hero-eyebrow">
+            <span class="pulse-dot"></span>
+            <span>AGÊNCIA DE SITES CONCEITO PARA EMPRESAS</span>
+          </div>
+
+          <h1 id="heroTitle">
+            Sites que fazem sua empresa parecer <em>incomparável</em>.
+          </h1>
+
+          <p class="hero-lead" id="heroSubtitle">
+            Criamos experiências interativas com design editorial, animações de rolagem e funil direto para o WhatsApp — feitas para elevar o valor percebido da sua marca e transformar visitas em clientes.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn-primary"
+              href="https://wa.me/5522999632040?text=Ol%C3%A1%20Conspire!%20Quero%20um%20site%20conceito%20para%20a%20minha%20empresa.%20Pode%20me%20explicar%20como%20funciona%3F"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Solicitar orçamento no WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="btn-secondary" href="#portfolio">
+              Ver case real ao vivo
+            </a>
+          </div>
+
+          <!-- Seletor de Temas ao Vivo (demonstra a interatividade no 1º segundo!) -->
+          <div class="theme-bar">
+            <span class="theme-label">Teste paletas ao vivo:</span>
+            <div class="theme-pills" role="tablist" aria-label="Testar paleta visual">
+              <button class="theme-pill is-active" data-theme-key="obsidian" role="tab" aria-selected="true">
+                <span class="swatch" style="background:#E5C178"></span>
+                <span>Obsidian</span>
+              </button>
+              <button class="theme-pill" data-theme-key="cobalto" role="tab" aria-selected="false">
+                <span class="swatch" style="background:#38BDF8"></span>
+                <span>Cobalto</span>
+              </button>
+              <button class="theme-pill" data-theme-key="salvia" role="tab" aria-selected="false">
+                <span class="swatch" style="background:#52B788"></span>
+                <span>Clínicas</span>
+              </button>
+              <button class="theme-pill" data-theme-key="terracota" role="tab" aria-selected="false">
+                <span class="swatch" style="background:#E07A5F"></span>
+                <span>Editorial</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Palco Visual do Hero: Mockup Desktop + iPhone Flutuante + Sombra 1/4 -->
+        <div class="hero-stage-col" id="heroVisualStage">
+          <div class="stage-shadow" id="heroStageShadow" aria-hidden="true"></div>
+
+          <div class="browser-mockup" id="heroDesktopCard">
+            <div class="browser-chrome">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">confeitarialetty • projeto conspire</span>
+              <span class="live-pill">LIVE</span>
+            </div>
+            <div class="browser-screen">
+              <img
+                id="heroShowcaseImg"
+                src="assets/case_letty_desktop_hero.webp"
+                alt="Projeto real desenvolvido pela Conspire — Confeitaria Letty"
+              />
+            </div>
+          </div>
+
+          <div class="phone-mockup" id="heroPhoneCard">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <img
+              src="assets/case_letty_mobile_hero.webp"
+              alt="Versão mobile responsiva criada pela Conspire"
+            />
+          </div>
+        </div>
+      </div>
+
+      <a href="#transformacao" class="scroll-cue" aria-label="Role para ver a transformação">
+        <span>Role para ver a transformação</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 2: SCROLL SCRUBBING EM CANVAS RETINA 60FPS
+         ("Do Site Comum ao Site Conceito Conspire")
+         ============================================================ -->
+    <section class="transform-section" id="transformacao" aria-label="Transformação controlada pela rolagem">
+      <div class="transform-sticky">
+        <div class="transform-grid">
+          <div class="transform-copy">
+            <span class="section-kicker">SCROLL INTERATIVO • ANTES E DEPOIS</span>
+            <h2>Por que um site comum faz você perder vendas <em>em silêncio</em>.</h2>
+            <p class="transform-lead">
+              Role devagar para ver como transformamos uma presença genérica em uma máquina de autoridade e pedidos no WhatsApp.
+            </p>
+
+            <ol class="transform-steps" id="transformSteps">
+              <li class="transform-step is-active" data-step="0">
+                <span class="step-idx">01</span>
+                <div>
+                  <strong>Template genérico (o que todo concorrente usa)</strong>
+                  <p>Visual apagado, sem diferenciação e botão escondido que faz o visitante fechar a aba.</p>
+                </div>
+              </li>
+              <li class="transform-step" data-step="1">
+                <span class="step-idx">02</span>
+                <div>
+                  <strong>Direção de arte + Arquitetura de conversão</strong>
+                  <p>Tipografia editorial, narrativa focada no produto e CTAs com mensagem já pronta no WhatsApp.</p>
+                </div>
+              </li>
+              <li class="transform-step" data-step="2">
+                <span class="step-idx">03</span>
+                <div>
+                  <strong>Experiência Conspire de alto impacto</strong>
+                  <p>Parallax fluido, animações no scroll, mobile impecável e percepção imediata de marca premium.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="progress-row" aria-hidden="true">
+              <div class="progress-track">
+                <div class="progress-fill" id="transformProgressFill"></div>
+              </div>
+              <span class="progress-label" id="transformProgressLabel">FASE 01 / 03</span>
+            </div>
+          </div>
+
+          <!-- Canvas 60fps de transformação controlada pela rolagem -->
+          <div class="transform-canvas-wrap">
+            <canvas
+              id="transformCanvas"
+              class="transform-canvas"
+              width="960"
+              height="680"
+              aria-label="Demonstração interativa da evolução de um site comum para um site conceito Conspire"
+            ></canvas>
+            <div class="canvas-hint" id="transformHint">↓ Role para transformar</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 3: CASE REAL EM DESTAQUE + SOMBRAS DE PROFUNDIDADE 1/4
+         ============================================================ -->
+    <section class="portfolio-section" id="portfolio" aria-label="Case real Conspire">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CASE REAL NO AR • PROVA DE QUALIDADE</span>
+          <h2>Não prometemos design bonito. <em>Mostramos funcionando.</em></h2>
+          <p>
+            Veja os detalhes do site conceito que criamos para a <strong>Confeitaria Letty (Curitiba)</strong> — cada bloco abaixo reage ao movimento do mouse com sombra de profundidade real.
+          </p>
+        </div>
+
+        <div class="case-grid">
+          <article class="case-card" data-depth-card>
+            <div class="case-media">
+              <img src="assets/case_letty_festa.webp" alt="" class="case-shadow" aria-hidden="true" />
+              <img src="assets/case_letty_festa.webp" alt="Troca dinâmica de tema e produto no Hero" class="case-img" loading="lazy" />
+            </div>
+            <div class="case-info">
+              <span class="case-tag">INTERAÇÃO NO HERO</span>
+              <h3>Troca de produto que muda o site inteiro</h3>
+              <p>O cliente interage com os sabores/produtos e toda a identidade da página responde na hora.</p>
+            </div>
+          </article>
+
+          <article class="case-card" data-depth-card>
+            <div class="case-media">
+              <img src="assets/case_letty_pour.webp" alt="" class="case-shadow" aria-hidden="true" />
+              <img src="assets/case_letty_pour.webp" alt="Animação em 48 quadros controlada pela rolagem" class="case-img" loading="lazy" />
+            </div>
+            <div class="case-info">
+              <span class="case-tag">SCROLL SCRUBBING</span>
+              <h3>Animações fluidas guiadas pela rolagem</h3>
+              <p>Sequências otimizadas em WebP/Canvas que prendem a atenção sem pesar nem travar o navegador.</p>
+            </div>
+          </article>
+
+          <article class="case-card" data-depth-card>
+            <div class="case-media case-media-phone">
+              <img src="assets/case_letty_mobile_pour.webp" alt="" class="case-shadow case-shadow-phone" aria-hidden="true" />
+              <img src="assets/case_letty_mobile_pour.webp" alt="Experiência mobile 390px validada" class="case-img case-img-phone" loading="lazy" />
+            </div>
+            <div class="case-info">
+              <span class="case-tag">MOBILE-FIRST REAL</span>
+              <h3>Pensado para quem acessa pelo Instagram</h3>
+              <p>Mais de 80% dos clientes chegam pelo celular — botões confortáveis, carregamento rápido e pedidos prontos no WhatsApp.</p>
+            </div>
+          </article>
+
+          <article class="case-card" data-depth-card>
+            <div class="case-media">
+              <img src="assets/case_letty_footer.webp" alt="" class="case-shadow" aria-hidden="true" />
+              <img src="assets/case_letty_footer.webp" alt="Rodapé editorial com tipografia texturizada" class="case-img" loading="lazy" />
+            </div>
+            <div class="case-info">
+              <span class="case-tag">ASSINATURA VISUAL</span>
+              <h3>Detalhes que fazem o cliente lembrar da marca</h3>
+              <p>Tipografia gigante texturizada e acabamentos dignos de grandes marcas nacionais.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="case-live-banner">
+          <div>
+            <strong>Quer navegar no projeto real agora?</strong>
+            <p>Abra o site da Confeitaria Letty em uma nova aba e teste todos os efeitos ao vivo.</p>
+          </div>
+          <a
+            class="btn-primary"
+            href="https://brunosguedes.github.io/confeitaria-letty-site-conceito/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Abrir case ao vivo ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 4: SOLUÇÕES & FORMATOS PARA EMPRESAS
+         ============================================================ -->
+    <section class="plans-section" id="planos" aria-label="Soluções Conspire para empresas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">SOLUÇÕES PARA EMPRESAS</span>
+          <h2>Escolha o formato ideal para o <em>momento da sua marca</em></h2>
+          <p>Todos os projetos já incluem design responsivo para celular, otimização de velocidade e botões inteligentes de WhatsApp.</p>
+        </div>
+
+        <div class="plans-grid">
+          <!-- Plano 1 -->
+          <article class="plan-card">
+            <span class="plan-kicker">RÁPIDA &amp; DIRETA</span>
+            <h3>Landing Page de Conversão</h3>
+            <p class="plan-desc">Perfeita para tráfego pago (Instagram/Google), lançamentos e serviços locais que precisam gerar mensagens todos os dias.</p>
+            <ul class="plan-list">
+              <li>Página única focada em vendas e WhatsApp</li>
+              <li>Mensagens pré-preenchidas por produto/serviço</li>
+              <li>Layout 100% adaptado para celular</li>
+              <li>Entrega ágil pronta para anunciar</li>
+            </ul>
+            <a
+              class="plan-btn"
+              href="https://wa.me/5522999632040?text=Ol%C3%A1%20Conspire!%20Tenho%20interesse%20na%20Landing%20Page%20de%20Convers%C3%A3o%20para%20a%20minha%20empresa.%20Pode%20me%20passar%20valores%20e%20prazo%3F"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Cotar Landing Page →
+            </a>
+          </article>
+
+          <!-- Plano 2 (Destaque) -->
+          <article class="plan-card plan-featured">
+            <span class="plan-badge">MAIS PROCURADO</span>
+            <span class="plan-kicker">ALTO IMPACTO VISUAL</span>
+            <h3>Site Conceito Editorial</h3>
+            <p class="plan-desc">O padrão Conspire: transforma o seu negócio em referência do nicho com visual memorável e experiência interativa exclusiva.</p>
+            <ul class="plan-list">
+              <li>Design exclusivo criado sob medida para sua marca</li>
+              <li>Parallax multicamadas + animações no scroll</li>
+              <li>Troca interativa de produtos/variações</li>
+              <li>Montador de orçamento com WhatsApp pré-preenchido</li>
+              <li>Publicação e acompanhamento técnico</li>
+            </ul>
+            <a
+              class="plan-btn plan-btn-featured"
+              href="https://wa.me/5522999632040?text=Ol%C3%A1%20Conspire!%20Quero%20fazer%20um%20Site%20Conceito%20Editorial%20(igual%20ao%20padr%C3%A3o%20do%20portf%C3%B3lio)%20para%20a%20minha%20empresa.%20Como%20funciona%20o%20investimento%3F"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Quero um Site Conceito →
+            </a>
+          </article>
+
+          <!-- Plano 3 -->
+          <article class="plan-card">
+            <span class="plan-kicker">ESCALA &amp; PERSONALIZAÇÃO</span>
+            <h3>Projeto Sob Medida</h3>
+            <p class="plan-desc">Para empresas que precisam de múltiplas páginas, catálogos completos, áreas personalizadas ou integrações específicas.</p>
+            <ul class="plan-list">
+              <li>Estrutura multipágina ou catálogo completo</li>
+              <li>Integrações com CRM, formulários ou agendas</li>
+              <li>Identidade visual digital + copy estratégica</li>
+              <li>Suporte dedicado na publicação e domínio</li>
+            </ul>
+            <a
+              class="plan-btn"
+              href="https://wa.me/5522999632040?text=Ol%C3%A1%20Conspire!%20Preciso%20de%20um%20Projeto%20Sob%20Medida%20para%20a%20minha%20empresa.%20Podemos%20alinhar%20o%20escopo%3F"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Falar sobre projeto sob medida →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 5: CONFIGURADOR DE BRIEFING -> WHATSAPP (22) 99963-2040
+         ============================================================ -->
+    <section class="briefing-section" id="orcamento" aria-label="Solicitar orçamento Conspire">
+      <div class="container briefing-grid">
+        <div class="briefing-copy">
+          <span class="section-kicker section-kicker-dark">VAMOS TIRAR DO PAPEL</span>
+          <h2>Receba uma proposta sob medida direto no <em>WhatsApp</em>.</h2>
+          <p>
+            Conte em 15 segundos qual é o seu segmento e o que você precisa. Nossa equipe já recebe o resumo organizado e responde com ideias reais para o seu negócio.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <strong>100%</strong>
+              <span>Design exclusivo, zero template engessado</span>
+            </div>
+            <div class="stat-box">
+              <strong>Mobile</strong>
+              <span>Validado em celular antes de publicar</span>
+            </div>
+            <div class="stat-box">
+              <strong>Direto</strong>
+              <span>Atendimento humano via WhatsApp</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="briefing-card">
+          <span class="briefing-tag">ORÇAMENTO EM 1 CLIQUE</span>
+          <h3>Monte seu briefing rápido</h3>
+
+          <div class="field-group">
+            <label for="bizType">Qual é o segmento da sua empresa?</label>
+            <select id="bizType">
+              <option value="Gastronomia, Confeitaria ou Delivery">Gastronomia, Confeitaria ou Delivery</option>
+              <option value="Clínica, Saúde ou Estética">Clínica, Saúde ou Estética</option>
+              <option value="Loja, Marca Própria ou Pet">Loja, Marca Própria ou Pet</option>
+              <option value="Arquitetura, Engenharia ou Imóveis">Arquitetura, Engenharia ou Imóveis</option>
+              <option value="Serviços, Escritório ou Consultoria">Serviços, Escritório ou Consultoria</option>
+              <option value="Outro segmento">Outro segmento</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">O que você quer incluir?</span>
+            <div class="check-grid" id="briefingChecks">
+              <label class="check-pill">
+                <input type="checkbox" value="Site Conceito Premium" checked />
+                <span>✨ Site Conceito</span>
+              </label>
+              <label class="check-pill">
+                <input type="checkbox" value="Botões de WhatsApp prontos" checked />
+                <span>💬 Funil WhatsApp</span>
+              </label>
+              <label class="check-pill">
+                <input type="checkbox" value="Animações interativas no scroll" />
+                <span>🎬 Animações Scroll</span>
+              </label>
+              <label class="check-pill">
+                <input type="checkbox" value="Catálogo de produtos/serviços" />
+                <span>🛍️ Catálogo</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="msg-preview">
+            <span class="msg-preview-label">Mensagem que será aberta no WhatsApp:</span>
+            <p id="briefingPreview"></p>
+          </div>
+
+          <a
+            id="briefingSendBtn"
+            class="briefing-cta"
+            href="https://wa.me/5522999632040"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Enviar no WhatsApp • (22) 99963-2040 →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       SEÇÃO 6: RODAPÉ EDITORIAL COM PALAVRA "CONSPIRE" + OURO LÍQUIDO
+       ESCORRENDO CONFORME A ROLAGEM
+       ============================================================ -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container footer-top">
+      <div class="footer-col">
+        <strong>CONSPIRE • Web Studio</strong>
+        <p>Sites conceito, landing pages interativas e experiências digitais criadas para empresas venderem mais.</p>
+      </div>
+      <div class="footer-col footer-links">
+        <a
+          href="https://wa.me/5522999632040?text=Ol%C3%A1%20Conspire!%20Quero%20conversar%20sobre%20um%20site%20para%20a%20minha%20empresa."
+          target="_blank"
+          rel="noopener noreferrer"
+        >WhatsApp (22) 99963-2040</a>
+        <a
+          href="https://brunosguedes.github.io/confeitaria-letty-site-conceito/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Case: Confeitaria Letty ↗</a>
+      </div>
+    </div>
+
+    <!-- Tipografia gigante CONSPIRE com ouro líquido escorrendo no scroll -->
+    <div class="footer-wordmark-stage" id="footerWordmarkStage">
+      <div class="wordmark-svg-wrap" aria-label="CONSPIRE">
+        <!-- Camada 1: Tipografia nítida branca base -->
+        <svg class="wm-svg wm-base" viewBox="0 0 1200 185" role="img" aria-label="CONSPIRE">
+          <text x="600" y="146" text-anchor="middle" font-family="Syne, sans-serif" font-weight="800" font-size="132" letter-spacing="-2" fill="#FFFFFF">CONSPIRE</text>
+        </svg>
+
+        <!-- Camada 2: Cobertura metálica dourada líquida escorrendo no topo das letras (revelada via scroll!) -->
+        <svg class="wm-svg wm-drip" id="wordmarkDrip" viewBox="0 0 1200 185" aria-hidden="true">
+          <defs>
+            <linearGradient id="goldLiquid" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FFF5D1"/>
+              <stop offset="32%" stop-color="#E8C26F"/>
+              <stop offset="68%" stop-color="#C9933B"/>
+              <stop offset="100%" stop-color="#F7DC94"/>
+            </linearGradient>
+            <clipPath id="conspireTextClip">
+              <text x="600" y="146" text-anchor="middle" font-family="Syne, sans-serif" font-weight="800" font-size="132" letter-spacing="-2">CONSPIRE</text>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#conspireTextClip)">
+            <path
+              d="M 0,0 L 1200,0 L 1200,96
+                 C 1168,96 1162,132 1142,132 C 1122,132 1118,86 1090,86
+                 C 1062,86 1054,126 1034,126 C 1014,126 1008,90 975,90
+                 C 942,90 934,136 912,136 C 890,136 882,84 845,84
+                 C 808,84 798,122 778,122 C 758,122 752,88 715,88
+                 C 678,88 668,134 646,134 C 624,134 616,84 580,84
+                 C 544,84 534,126 514,126 C 494,126 486,88 448,88
+                 C 410,88 400,136 378,136 C 356,136 348,84 312,84
+                 C 276,84 266,124 246,124 C 226,124 218,88 182,88
+                 C 146,88 138,134 116,134 C 94,134 84,90 45,90
+                 C 20,90 10,104 0,104 Z"
+              fill="url(#goldLiquid)"
+            />
+            <path
+              d="M 0,24 L 1200,24 L 1200,66
+                 C 1130,80 1060,54 980,72
+                 C 890,88 810,56 720,74
+                 C 630,88 540,56 450,74
+                 C 360,88 270,56 180,74
+                 C 100,86 45,62 0,70 Z"
+              fill="rgba(255, 255, 255, 0.34)"
+            />
+          </g>
+        </svg>
+      </div>
+      <p class="wordmark-caption">DESIGN EDITORIAL • PERFORMANCE • CONVERSÃO REAL</p>
+    </div>
+
+    <div class="container footer-legal">
+      <span>© Conspire — Estúdio de Criação de Sites para Empresas</span>
+      <span>Atendimento via WhatsApp: (22) 99963-2040</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
