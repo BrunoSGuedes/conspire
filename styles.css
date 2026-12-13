@@ -1040,6 +1040,36 @@ a {
   background: linear-gradient(180deg, var(--accent) 0%, rgba(229, 193, 120, 0.18) 100%);
 }
 
+.saas-feature-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 26px 30px;
+  margin-bottom: 24px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(18, 27, 46, 0.92), rgba(10, 14, 24, 0.92));
+  border: 1px solid rgba(229, 193, 120, 0.28);
+}
+
+.saas-feature-info {
+  max-width: 68ch;
+}
+
+.saas-feature-info h3 {
+  margin: 0 0 6px;
+  font-family: "Syne", sans-serif;
+  font-size: 1.25rem;
+}
+
+.saas-feature-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.54;
+  color: var(--text-muted);
+}
+
 .case-live-banner {
   display: flex;
   align-items: center;
@@ -1628,7 +1658,37 @@ a {
     grid-template-columns: 1fr;
   }
 
-  .case-live-banner {
+  .saas-feature-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 26px 30px;
+  margin-bottom: 24px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(18, 27, 46, 0.92), rgba(10, 14, 24, 0.92));
+  border: 1px solid rgba(229, 193, 120, 0.28);
+}
+
+.saas-feature-info {
+  max-width: 68ch;
+}
+
+.saas-feature-info h3 {
+  margin: 0 0 6px;
+  font-family: "Syne", sans-serif;
+  font-size: 1.25rem;
+}
+
+.saas-feature-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.54;
+  color: var(--text-muted);
+}
+
+.case-live-banner {
     padding: 20px;
   }
 }
